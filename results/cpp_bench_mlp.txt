@@ -1,0 +1,4 @@
+Loaded ort:models/mlp.onnx: n_features=64 n_outputs=10
+Registered kinds: ort
+ort_batch1             cold=1.2779 mean=0.0047 p50=0.0039 p95=0.0069 min=0.0033 rss_before=18.62MB rss_peak=18.62MB
+ort_batchN             cold=0.1439 mean=0.0801 p50=0.0693 p95=0.1436 min=0.0542 rss_before=18.75MB rss_peak=18.75MB

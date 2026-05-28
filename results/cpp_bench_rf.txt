@@ -1,0 +1,4 @@
+Loaded ort:models/rf.onnx: n_features=64 n_outputs=10
+Registered kinds: ort
+ort_batch1             cold=0.2967 mean=0.0191 p50=0.0182 p95=0.0228 min=0.0170 rss_before=95.02MB rss_peak=95.02MB
+ort_batchN             cold=8.3626 mean=9.4229 p50=8.2565 p95=15.2396 min=6.2656 rss_before=95.02MB rss_peak=95.02MB
